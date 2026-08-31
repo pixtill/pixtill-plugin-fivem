@@ -1,0 +1,17 @@
+# ─── Pixtill plugin ─────────────────────────────────────────────────────────
+# Add these lines to your server.cfg. Keep your API key secret — never commit it.
+
+# Required. Find both in the Pixtill panel:
+set pixtill_apiKey "paste-your-api-key-here"                    # Settings -> API keys
+set pixtill_serverUuid "00000000-0000-0000-0000-000000000000"  # Servers
+
+# Optional overrides (defaults live in config.lua):
+# set pixtill_apiUrl "https://api.pixtill.com/v1"
+# set pixtill_pollInterval "30s"
+# set pixtill_debug "false"
+
+# Optional: let an admin group run `pixtill reload` in-game (console always may):
+# add_ace group.admin command.pixtill allow
+
+# Start the resource (folder name must match):
+ensure pixtill-plugin-fivem

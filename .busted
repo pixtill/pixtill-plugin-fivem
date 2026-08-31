@@ -1,0 +1,15 @@
+return {
+    default = {
+        ROOT = { "spec" },
+        pattern = "_spec",
+        lpath = "./src/?.lua;./spec/?.lua",
+        verbose = true,
+    },
+    coverage = {
+        ROOT = { "spec" },
+        pattern = "_spec",
+        lpath = "./src/?.lua;./spec/?.lua",
+        coverage = true,
+        verbose = true,
+    },
+}

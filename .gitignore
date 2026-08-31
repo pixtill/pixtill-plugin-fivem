@@ -1,0 +1,10 @@
+# IDE
+.idea/
+.vscode/
+
+# LuaCov output
+luacov.stats.out
+luacov.report.out
+
+# Logs
+*.log
